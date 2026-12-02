@@ -90,6 +90,10 @@ body {
     align-items: center;
     justify-content: space-between;
 }
+form {
+    width: 90%;
+    margin-inline: auto;
+}
 
 header h1 {
     display: inline-block;
